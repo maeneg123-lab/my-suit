@@ -1,19 +1,17 @@
 body {
     background-color: #0F172A;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    display: flex;           /* <-- УБРАТЬ */
-    justify-content: center; /* <-- УБРАТЬ */
     min-height: 100vh;
     margin: 0;
     padding: 40px 20px;
     box-sizing: border-box;
     font-size: 18px;
     line-height: 1.6;
-    overflow-x: hidden; /* <-- ДОБАВИТЬ: убирает горизонтальный скролл */
+    overflow-x: hidden; /* Убирает горизонтальный скролл */
 }
 
 html {
-    scroll-behavior: smooth; /* Включает плавную прокрутку для всей страницы */
+    scroll-behavior: smooth;
 }
 
 button {
@@ -29,37 +27,37 @@ button {
 }
 
 button:hover {
-    background-color: #ce7f2c; /* Цвет при наведении */
+    background-color: #ce7f2c;
 }
 
 .service-code {
-    border-radius: 25px; /* Закругленные углы */
+    border-radius: 25px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
     border: 1px solid #334155;
     background-color: #1E293B;
     align-items: stretch;
-    margin-bottom: 10px
+    margin-bottom: 10px; /* исправлена пропущенная ; */
     display: flex;
-    flex-direction: column; /* Элементы идут друг под другом */
-    align-items: center;    /* Центрируем всё по горизонтали */
-    gap: 0px;              /* Расстояние между карточкой и "тест" */
+    flex-direction: column;
+    align-items: center;
+    gap: 0px;
     width: 100%;
-    max-width: 800px;       /* Ограничиваем ширину, чтобы не растягивалось */
+    max-width: 800px;
     animation: slideUp 0.8s ease-out forwards;
 }
 
 .service {
-    border-radius: 25px; /* Закругленные углы */
+    border-radius: 25px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
     background-color: #4868a8;
     align-items: stretch;
-    margin-bottom: 10px
+    margin-bottom: 10px; /* исправлена пропущенная ; */
     display: flex;
-    flex-direction: column; /* Элементы идут друг под другом */
-    align-items: center;    /* Центрируем всё по горизонтали */
-    gap: 0px;              /* Расстояние между карточкой и "тест" */
+    flex-direction: column;
+    align-items: center;
+    gap: 0px;
     width: 100%;
-    max-width: 800px;       /* Ограничиваем ширину, чтобы не растягивалось */
+    max-width: 800px;
     animation: slideUp 0.8s ease-out forwards;
 }
 
@@ -67,22 +65,17 @@ button:hover {
     border-radius: 25px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
     background-color: #4868a8;
-
-    /* --- ЦЕНТРИРОВАНИЕ БЛОКА --- */
-    margin-left: auto;   /* Отодвигает блок от левого края */
-    margin-right: auto;  /* Отодвигает блок от правого края */
-    margin-bottom: 10px; /* Отступ снизу (как было) */
-
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 10px;
     display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
-
     gap: 0px;
     width: 100%;
     max-width: 600px;
     animation: slideUp 0.8s ease-out forwards;
-
     padding: 20px;
     box-sizing: border-box;
 }
@@ -94,11 +87,10 @@ button:hover {
 .services-code {
     background-color: #0F172A;
     padding: 40px;
-    border-radius: 25px; /* Закругленные углы */
+    border-radius: 25px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
     text-align: center;
-    animation: slideUp 0.8s ease-out forwards;
-    gap: 20px;              /* Расстояние между карточкой и "тест" */
+    gap: 20px;
     display: flex;
     flex-direction: row;
     min-height: 100px;
@@ -109,57 +101,44 @@ button:hover {
     border-radius: 25px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
     background-color: #4868a8;
-
-    margin-bottom: 10px; /* <--- ДОБАВЛЕНА ТОЧКА С ЗАПЯТОЙ */
-
+    margin-bottom: 10px;
     display: flex;
-    flex-direction: column;  /* Элементы идут друг под другом */
-    align-items: flex-start; /* <--- ПРИЖИМАЕТ ВСЁ К ЛЕВОМУ КРАЮ */
-
-    margin-left: auto;   /* Отодвигает блок от левого края */
-    margin-right: auto;  /* Отодвигает блок от правого края */
-    margin-bottom: 10px; /* Отступ снизу (как было) */
-
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: auto;
+    margin-right: auto;
     gap: 0px;
     width: 100%;
     max-width: 800px;
     animation: slideUp 0.8s ease-out forwards;
-
-    /* Чтобы текст внутри тоже был по левому краю (если это текст) */
     text-align: left;
-
-    /* Небольшой внутренний отступ слева, чтобы текст не прилипал к самому краю */
     padding-left: 20px;
     box-sizing: border-box;
 }
 
 .card {
-    background-color: #4868a8; /* Белый фон (вместо transform) */
+    background-color: #4868a8;
     padding: 40px;
     border-radius: 25px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
-    text-align: center; /* Центрирует текст и строчные элементы */
+    text-align: center;
     animation: slideUp 0.8s ease-out forwards;
-
-    /* --- ДОБАВИТЬ ЭТО ДЛЯ ЦЕНТРИРОВАНИЯ БЛОКОВ --- */
     display: flex;
-    flex-direction: column;   /* Элементы идут друг под другом */
-    align-items: center;      /* Центрирует блоки (картинки, формы, кнопки) по горизонтали */
-    justify-content: center;  /* Центрирует по вертикали (если есть свободное место) */
-    gap: 15px;                /* Расстояние между элементами (опционально) */
-
-    width: 100%;              /* Чтобы блок занимал всю ширину */
-    box-sizing: border-box;   /* Чтобы padding не ломал ширину */
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+    box-sizing: border-box;
 }
 
 .services {
     background-color: #4868a8;
     padding: 40px;
-    border-radius: 25px; /* Закругленные углы */
+    border-radius: 25px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
     text-align: center;
-    animation: slideUp 0.8s ease-out forwards;
-    gap: 20px;              /* Расстояние между карточкой и "тест" */
+    gap: 20px;
     display: flex;
     flex-direction: row;
     min-height: 100px;
@@ -186,9 +165,9 @@ h3 {
     border-radius: 12px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
     text-align: center;
-    margin-top: 20px; /* Отступ от верхней карточки */
+    margin-top: 20px;
     width: 100%;
-    max-width: 800px; /* Чтобы не был слишком широким */
+    max-width: 800px;
     animation: slideUp 0.8s ease-out forwards;
 }
 
@@ -209,22 +188,66 @@ h3 {
     align-items: center;
 }
 
-/* Создаем анимацию (набор кадров) */
 @keyframes slideUp {
     from {
-        opacity: 0; /* Начинаем с полной прозрачности */
-        transform: translateY(30px); /* Смещаем карточку вниз на 30px */
+        opacity: 0;
+        transform: translateY(30px);
     }
     to {
-        opacity: 1; /* Заканчиваем полной непрозрачностью */
-        transform: translateY(0); /* Возвращаем на место */
+        opacity: 1;
+        transform: translateY(0);
     }
 }
 
+/* ===== МЕДИА-ЗАПРОС ДЛЯ ТЕЛЕФОНОВ ===== */
 @media (max-width: 768px) {
-    .services {
-        flex-direction: column; /* Картинка сверху, текст снизу */
-        gap: 20px;              /* Маленький отступ для телефона */
+    body {
         padding: 15px;
+        font-size: 16px;
+    }
+
+    .index_page {
+        padding: 0 10px;
+        gap: 30px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    .services,
+    .services-code {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .service,
+    .service-code,
+    .service-func,
+    .card {
+        padding: 20px;
+        max-width: 100%;
+    }
+
+    .no-wrap {
+        white-space: normal;
+    }
+
+    button {
+        width: 100%;
+        padding: 14px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .hero img {
+        width: 100%;
     }
 }
