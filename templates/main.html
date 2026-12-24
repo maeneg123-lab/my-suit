@@ -18,7 +18,13 @@
     <div class="service" style="max-width: 800px; background-color: #517cd2; gap: 50px; padding: 40px;">
         <img src="{{ i.url }}" width="550px" height="100%" alt="" style="border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);"/>
         <h1>{{ i.name }}</h1>
-        <h1 style="font-size: 30px; font-weight: 400px;">{{ i.code }}</h1>
+        <div class="services-code">
+    {% for i in port.code %}
+    <div class="service-code">
+        <h1>{{ i }}</h1>
+    </div>
+    {% endfor %}
+</div>
         <h3>{{ i.opis }}</h3>
         <a href="/project/{{ i.name }}" class="button"><button>подробнее о проекте</button></a>
     </div>
