@@ -1,15 +1,15 @@
 body {
     background-color: #0F172A;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    display: flex;
-    justify-content: center;
-    /* align-items: center; <-- ЛУЧШЕ УБРАТЬ, чтобы контент шел сверху вниз */
-    min-height: 100vh; /* <-- ГЛАВНОЕ ИЗМЕНЕНИЕ */
+    display: flex;           /* <-- УБРАТЬ */
+    justify-content: center; /* <-- УБРАТЬ */
+    min-height: 100vh;
     margin: 0;
-    padding: 40px 20px; /* Отступы от краев экрана */
+    padding: 40px 20px;
     box-sizing: border-box;
-    font-size: 18px; /* Было 16px, стало 18px (чуть крупнее) */
-    line-height: 1.6; /* Межстрочный интервал для читаемости */
+    font-size: 18px;
+    line-height: 1.6;
+    overflow-x: hidden; /* <-- ДОБАВИТЬ: убирает горизонтальный скролл */
 }
 
 html {
