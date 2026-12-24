@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block title %}{{ port.name }}{% endblock %}
+
+{% block content %}
+<h1>проект: {{ port.name }}</h1>
+<div class="service-photo">
+    <img src="{{ port.url }}" width="550px" height="100%" alt="" style="border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);"/>
+</div>
+<h1>{{ port.opis }}</h1>
+{% if port2.url_sit and port2.url_sit != "-" %}
+<a href="{{ port2.url_sit }}" class="h1"><button style="width: 300px; height: 50px;">посмотреть</button></a>
+{% endif %}
+<h1>функции проекта:</h1>
+<div class="service-func">
+    {% for i in port2.func %}
+        <h1>{{ i }}</h1>
+    {% endfor %}
+</div>
+<h1>навыки используемые в проекте:</h1>
+<div class="services-code">
+    {% for i in port.code %}
+    <div class="service-code">
+        <h1>{{ i }}</h1>
+    </div>
+    {% endfor %}
+</div>
+<h1>код:</h1>
+<a href="{{ port2.url_git }}" class="h1"><button style="width: 300px; height: 50px;">Смотреть код на GitHub</button></a>
+<br><br>
+<a href="/" class="button"><button style="background-color: #b0bed9;">← Назад к проектам</button></a>
+<br><br>
+<div class="service-photo">
+    {% for i in port2.url_pic %}
+        <img src="{{ i }}" width="550px" height="100%" alt="" style="border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);"/>
+    {% endfor %}
+</div>
+{% endblock %}

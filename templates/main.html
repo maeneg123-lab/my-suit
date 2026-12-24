@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block title %}главная{% endblock %}
+
+{% block content %}
+<h1>Егор — разработчик сайтов, ботов и веб-приложений</h1>
+<div class="services">
+    <img src="https://avatars.avto.ru/get-autoru-vos/1900789/c8434e1a9813beb926ba429f36da57ec/1200x900" width="500px" height="100%" alt="" style="border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);"/>
+    <div class="service">
+        <h1 style="font-size: 35px; font-weight: 500px; color: white;">приветствую! Меня зовут Егор! Мне 15 лет, живу в городе Рязань. Я занимаюсь разработкой приложений, сайтов, ботов, crm-систем и тд. Есть навыки python, Goland, HTML, CSS. Мой стек: фронтенд+бекэенд.</h1>
+    </div>
+</div>
+<br><br>
+<a href="#contact" class="button"><button>связаться со мной</button></a>
+<h1>портфолио и мои проекты</h1>
+<div class="card">
+{% for i in port %}
+    <div class="service" style="max-width: 800px; background-color: #517cd2; gap: 50px; padding: 40px;">
+        <img src="{{ i.url }}" width="550px" height="100%" alt="" style="border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);"/>
+        <h1>{{ i.name }}</h1>
+        <h1 style="font-size: 30px; font-weight: 400px;">{{ i.code }}</h1>
+        <h3>{{ i.opis }}</h3>
+        <a href="/project/{{ i.name }}" class="button"><button>подробнее о проекте</button></a>
+    </div>
+{% endfor %}
+</div>
+<h1 id="contact">контакты</h1>
+<div class="card" style="background-color: #4868a8;">
+    <h1>Telegram: @Egorchik247</h1>
+    <h1>телефон: 8-920-966-90-15</h1>
+</div>
+{% endblock %}
