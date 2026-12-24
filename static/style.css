@@ -251,3 +251,27 @@ h3 {
         width: 100%;
     }
 }
+
+/* Жёсткое исправление для мобильных */
+@media (max-width: 768px) {
+    html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+        margin: 0;
+        padding: 0;
+    }
+
+    .index_page {
+        width: 100%;
+        max-width: 100%;
+        padding: 10px;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    * {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+}
