@@ -19,9 +19,9 @@
         <img src="{{ i.url }}" width="550px" height="100%" alt="" style="border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);"/>
         <h1>{{ i.name }}</h1>
         <div class="services-code">
-    {% for i in port.code %}
+    {% for e in i.code %}
     <div class="service-code">
-        <h1>{{ i }}</h1>
+        <h1>{{ e }}</h1>
     </div>
     {% endfor %}
 </div>
