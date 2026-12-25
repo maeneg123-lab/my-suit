@@ -93,7 +93,7 @@ button:hover {
     gap: 20px;
     display: flex;
     flex-direction: row;
-    min-height: 40px;
+    min-height: 20px;
     animation: slideUp 0.8s ease-out forwards;
 }
 
