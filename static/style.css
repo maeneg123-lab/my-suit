@@ -219,8 +219,7 @@ h3 {
         font-size: 18px;
     }
 
-    .services,
-    .services-code {
+    services {
         flex-direction: column;
         padding: 20px;
     }
