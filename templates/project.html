@@ -28,6 +28,8 @@
 <h1>код:</h1>
 {% if port2.url_git and port2.url_git != "" %}
 <a href="{{ port2.url_git }}" class="h1"><button style="width: 300px; height: 50px;">Смотреть код на GitHub</button></a>
+{% else %}
+<h1>пока что нету открытого кода для этого проекта</h1>
 {% endif %}
 <br><br>
 <a href="/" class="button"><button style="background-color: #b0bed9;">← Назад к проектам</button></a>
