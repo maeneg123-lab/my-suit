@@ -298,3 +298,21 @@ h3 {
         white-space: nowrap;  /* Текст не переносится внутри плашки */
     }
 }
+
+@media (max-width: 768px) {
+    /* Ограничиваем картинки внутри .services */
+    .services img {
+        width: 100%;
+        max-width: 300px;   /* Не больше 300px на телефоне */
+        height: auto;       /* Сохраняем пропорции */
+        object-fit: contain;
+        display: block;
+        margin: 0 auto;     /* Центрируем */
+    }
+
+    /* Если картинка лежит в .service-photo — тоже ограничиваем */
+    .service-photo img {
+        max-width: 100%;
+        height: auto;
+    }
+}
