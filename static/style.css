@@ -279,3 +279,26 @@ h3 {
         box-sizing: border-box;
     }
 }
+
+@media (max-width: 768px) {
+    .services-code {
+        flex-direction: row; /* Оставляем в ряд */
+        flex-wrap: nowrap;   /* Не переносим на новую строку */
+        gap: 10px;           /* Уменьшаем расстояние */
+        padding: 15px;       /* Уменьшаем внутренние отступы */
+        max-width: 100%;     /* Не больше экрана */
+        overflow-x: auto;    /* Если не влезает — можно скроллить (опционально) */
+    }
+
+    .services-code > * {
+        flex: 1 1 0;         /* Все элементы делят место поровну */
+        min-width: 0;        /* Разрешаем сжиматься */
+        padding: 10px;       /* Меньше отступов внутри */
+        font-size: 14px;     /* Меньше шрифт */
+    }
+
+    .services-code img {
+        max-width: 100%;
+        height: auto;
+    }
+}
