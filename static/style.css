@@ -282,23 +282,19 @@ h3 {
 
 @media (max-width: 768px) {
     .services-code {
-        flex-direction: row; /* Оставляем в ряд */
-        flex-wrap: nowrap;   /* Не переносим на новую строку */
-        gap: 10px;           /* Уменьшаем расстояние */
-        padding: 15px;       /* Уменьшаем внутренние отступы */
-        max-width: 100%;     /* Не больше экрана */
-        overflow-x: auto;    /* Если не влезает — можно скроллить (опционально) */
+        flex-direction: row;
+        flex-wrap: wrap;      /* Разрешаем перенос на новую строку */
+        justify-content: center;
+        gap: 8px;             /* Маленький отступ между плашками */
+        padding: 15px;
+        max-width: 100%;
     }
 
     .services-code > * {
-        flex: 1 1 0;         /* Все элементы делят место поровну */
-        min-width: 0;        /* Разрешаем сжиматься */
-        padding: 10px;       /* Меньше отступов внутри */
-        font-size: 14px;     /* Меньше шрифт */
-    }
-
-    .services-code img {
-        max-width: 100%;
-        height: auto;
+        flex: 0 1 auto;       /* Не растягиваем, но и не сжимаем до полоски */
+        min-width: auto;      /* Убираем сжатие */
+        padding: 6px 12px;    /* Компактные отступы */
+        font-size: 14px;      /* Читаемый шрифт */
+        white-space: nowrap;  /* Текст не переносится внутри плашки */
     }
 }
