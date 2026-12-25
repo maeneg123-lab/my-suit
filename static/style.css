@@ -316,3 +316,29 @@ h3 {
         height: auto;
     }
 }
+
+@media (max-width: 768px) {
+    .services {
+        flex-direction: column !important; /* !important перебивает всё */
+        align-items: center;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .services img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .service {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .service h1 {
+        font-size: 20px !important; /* Уменьшаем текст */
+        line-height: 1.4;
+    }
+}
